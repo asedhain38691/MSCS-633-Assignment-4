@@ -1,0 +1,25 @@
+# =============================================================================
+# requirements.txt — Fraud Detection AutoEncoder (PyOD)
+# =============================================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version : >= 3.8
+# =============================================================================
+
+# ── Core data science ────────────────────────────────────────────────────────
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+matplotlib>=3.6.0
+
+# ── Outlier / anomaly detection ───────────────────────────────────────────────
+pyod>=1.1.0                 # PyOD AutoEncoder and 40+ outlier algorithms
+
+# ── Deep learning backend (PyOD AutoEncoder requires one of these) ────────────
+tensorflow>=2.12.0          # preferred backend for pyod AutoEncoder
+# torch>=2.0.0              # alternative: uncomment if using PyTorch backend
+
+# ── Optional — Jupyter notebook support ──────────────────────────────────────
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
